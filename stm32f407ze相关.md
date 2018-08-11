@@ -1,5 +1,5 @@
 
-:green_apple: : 
+:green_apple:
 
 ***
 
