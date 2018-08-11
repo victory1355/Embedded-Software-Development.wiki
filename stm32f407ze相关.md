@@ -1,3 +1,4 @@
+![](https://github.com/victory1355/LOG_4_Embedded-Software-Development/blob/master/ic.png)
 
 :green_apple:
 
